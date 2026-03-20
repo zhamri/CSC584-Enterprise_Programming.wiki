@@ -10,6 +10,12 @@ This gives:
 - github_actions_deploy_key
 - github_actions_deploy_key.pub
 
+| File                            | Purpose                                           |
+| ------------------------------- | ------------------------------------------------- |
+| `github_actions_deploy_key`     | 🔐 Private key → put in GitHub Secrets            |
+| `github_actions_deploy_key.pub` | 🔓 Public key → put in server (`authorized_keys`) |
+
+
 Add the public key to your Droplet:
 ```
 ssh-copy-id -i github_actions_deploy_key.pub root@YOUR_SERVER_IP
