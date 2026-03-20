@@ -52,7 +52,7 @@ name: Build and Deploy JSP Servlet App
 on:
   push:
     branches:
-      - main
+      - mydeploy
 
 jobs:
   build-and-deploy:
