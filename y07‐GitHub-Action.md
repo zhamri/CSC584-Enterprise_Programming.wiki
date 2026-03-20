@@ -25,7 +25,12 @@ Or manually append it to:
 ~/.ssh/authorized_keys
 ```
 
-### 2. Add GitHub repository secrets
+### 2. Logging into the server to check the key
+```
+% ssh -i ./github_actions_deploy_key 'root@YOUR_SERVER_IP'
+```
+
+### 3. Add GitHub repository secrets
 In GitHub repo:
 >Settings → Secrets and variables → Actions
 
@@ -35,7 +40,7 @@ Create these secrets:
 - DO_SSH_KEY = contents of github_actions_deploy_key
 - DO_PORT = 22
 
-### 3. Create the GitHub Actions workflow
+### 4. Create the GitHub Actions workflow
 Create this file:
 ```
 .github/workflows/deploy.yml
