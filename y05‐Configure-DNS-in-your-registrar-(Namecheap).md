@@ -21,6 +21,6 @@ Value: cname.vercel-dns.com
 ### 3. CSC584 → DigitalOcean
 ```
 Type: A
-Host: api
+Host: csc584
 Value: YOUR_DIGITALOCEAN_IP
 ```
