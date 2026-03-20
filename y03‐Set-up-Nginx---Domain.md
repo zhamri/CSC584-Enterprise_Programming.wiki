@@ -1,6 +1,8 @@
 ### 1. Install Nginx
 ```
-apt install nginx -y
+sudo apt install nginx -y
+sudo systemctl enable nginx
+sudo systemctl start nginx
 ```
 
 ### 2. Configure reverse proxy
