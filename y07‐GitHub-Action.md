@@ -2,6 +2,9 @@
 On your own machine, generate a deployment key:
 ```
 ssh-keygen -t ed25519 -C "github-actions-deploy" -f github_actions_deploy_key
+
+(best practices)
+ssh-keygen -t ed25519 -C "github-actions-deploy" -f ~/.ssh/github_actions_deploy_key
 ```
 This gives:
 - github_actions_deploy_key
