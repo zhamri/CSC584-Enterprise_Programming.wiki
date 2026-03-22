@@ -2,9 +2,10 @@
 ```
 http://localhost:8080/CSC584_Enterprise_Programming_war_exploded/hello
 ```
-The endpoint is too long. Why `_war_exploded` appears?
+The endpoint is too long. Why does `_war_exploded` appear?
 - It is NOT from Tomcat
-- It is from IntelliJ IDEA deployment configuration
+- It is from the IntelliJ IDEA deployment configuration
+- Used by IntelliJ for fast development. It indicates the development product, not the production.
 
 ### How to remove `_war_exploded`?
 ----
