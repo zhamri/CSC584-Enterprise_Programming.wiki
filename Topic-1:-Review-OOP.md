@@ -53,6 +53,20 @@ Students are required to:
    - Convert Vehicle into an abstract class
    - Add abstract method `startEngine()`
 
+#### Expected Output
+
+Students should produce:
+
+1. A simple class diagram (Vehicle → Car, Motorcycle)
+2. Java classes demonstrating:
+   - Inheritance
+   - Polymorphism
+   - Interface implementation
+3. Sample output (console):
+```
+Car is driving at 120 km/h
+Motorcycle is driving at 80 km/h
+```
 
 ### 📚 Suggested Readings
 1. Oracle Java Documentation – OOP Concepts
