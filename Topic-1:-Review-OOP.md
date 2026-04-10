@@ -37,21 +37,21 @@ Activity: Designing a Simple Class Hierarchy
 Students are required to:
 1. Create a base class: Vehicle
    - Attributes: brand, speed
-   - Method: displayInfo()
+   - Method: `displayInfo()`
 2. Create subclasses using inheritance:
    - Car
    - Motorcycle
 3. Apply Polymorphism:
-   - Override displayInfo() in each subclass
+   - Override `displayInfo()` in each subclass
    - Each class should display different information
 4. Use Access Modifiers:
    - Apply private, protected, and public appropriately
 5. Create an Interface: Drivable
-   - Method: drive()
+   - Method: `drive()`
    - Implement this interface in Car and Motorcycle
 6. Use Abstract Class (Optional Enhancement):
    - Convert Vehicle into an abstract class
-   - Add abstract method startEngine()
+   - Add abstract method `startEngine()`
 
 
 ### 📚 Suggested Readings
