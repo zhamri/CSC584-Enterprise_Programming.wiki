@@ -46,19 +46,19 @@ The course is designed to introduce students to intermediate level Java programm
 ### References
 
 1. Tim Downey , Guide to Web Development with Java, Springer Nature
-[ISBN :9783030622749]
+   - [ISBN :9783030622749]
 
 2. Dave Wolf,A.J. Henley , Java EE Web Application Primer, Apress
-[ISBN :9781484231951]
+   - [ISBN :9781484231951]
 
 3. Dr. Liang , Introduction to Java Programming: Comprehension, Pearson; 11 edition (March 11, 2017)
-[ISBN :978-013467094]
+   - [ISBN :978-013467094]
 
 4. Joel Murach , Murach's Java Programming, Mike Murach & Associates
-[ISBN :978-194387207]
+   - [ISBN :978-194387207]
 
 5. Josh Juneau , Java EE 8 Recipes, Apress
-[ISBN :9781484235942]
+   - [ISBN :9781484235942]
 
 6. P. Karthik , Web Applications using JSP (Java Server Page), BPB Publications
-[ISBN :9789388176200]
+   - [ISBN :9789388176200]
