@@ -37,7 +37,7 @@
 1. Easy deployment (just run .jar)
 1. Works well with cloud (Railway, Render, etc.)
 
-❌ Disadvantages:
+### ❌ Disadvantages:
 1. Less focus on fundamentals (students may skip basics)
 1. “Magic” auto-config can confuse beginners
 
