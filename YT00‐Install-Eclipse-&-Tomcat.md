@@ -68,5 +68,5 @@ http://localhost:8080/MyJSPApp/
 ```
 
 References:
-1. [nstall & Configure Apache Tomcat 11 in Eclipse IDE (2025) | Configure Tomcat Web Server in Eclipse](https://youtu.be/zenu5Kgds6c?si=3qXBzegsxO_T5r8j)
+1. [Install & Configure Apache Tomcat 11 in Eclipse IDE (2025) | Configure Tomcat Web Server in Eclipse](https://youtu.be/zenu5Kgds6c?si=3qXBzegsxO_T5r8j)
 
