@@ -99,7 +99,10 @@ Servlets need a server:
 - Apache Tomcat (most common)
 - Jetty / GlassFish
 
-
+## Simple Analogy
+- Servlet = Chef (does the work)
+- JSP = Waiter (serves the result)
+>If waiter cooks → disaster 😄
 
 
 
