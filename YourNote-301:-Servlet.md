@@ -1,4 +1,4 @@
-### 1. What is a Servlet?
+## 1. What is a Servlet?
 
 A Servlet is a Java class that runs on a web server (e.g., Apache Tomcat) and handles HTTP requests.
 
@@ -7,7 +7,7 @@ Simple idea:
 - Servlet → processes request
 - Servlet → sends response (HTML/JSON)
 
-### 2. Servlet Lifecycle
+## 2. Servlet Lifecycle
 Every servlet follows this lifecycle:
 ```
 init() → service() → destroy()
@@ -17,7 +17,7 @@ Explanation:
 - `service()` → runs for every request
 - `destroy()` → runs when server stops
 
-### 3. Handling HTTP Requests
+## 3. Handling HTTP Requests
 Servlets mainly deal with HTTP methods:
 - `doGet()` → retrieve data
 - `doPost()` → send data (forms)
@@ -28,36 +28,36 @@ Example:
 protected void doGet(HttpServletRequest request, HttpServletResponse response)
 ```
 
-### 4. Request & Response Objects
+## 4. Request & Response Objects
 Two core objects:
 
-#### HttpServletRequest
+### HttpServletRequest
 - Get user input
 - Read parameters
 ```java
 String name = request.getParameter("name");
 ```
 
-#### HttpServletResponse
+### HttpServletResponse
 - Send output to browser
 ```java
 response.getWriter().println("Hello " + name);
 ```
 
-### 5. Servlet Mapping (URL Routing)
+## 5. Servlet Mapping (URL Routing)
 How URL connects to servlet:
 
-#### Using Annotation (modern way)
+### Using Annotation (modern way)
 ```java
 @WebServlet("/hello")
 ```
 
-#### Access via:
+### Access via:
 ```
 http://localhost:8080/hello
 ```
 
-### 6. Working with JSP
+## 6. Working with JSP
 - Servlet = logic
 - JSP = presentation
 
@@ -72,7 +72,7 @@ request.setAttribute("name", name);
 request.getRequestDispatcher("result.jsp").forward(request, response);
 ```
 
-### 7. Session Management
+## 7. Session Management
 
 HTTP is stateless → Servlets manage sessions:
 ```java
@@ -80,12 +80,12 @@ HttpSession session = request.getSession();
 session.setAttribute("user", "Zhamri");
 ```
 
-#### Used for:
+### Used for:
 - login systems
 - shopping carts
 
-### 8. Database Connection (JDBC)
-Servlets often connect to database:
+## 8. Database Connection (JDBC)
+Servlets often connect to a database:
 - MySQL / PostgreSQL / Oracle
 - Use JDBC
 
@@ -94,7 +94,7 @@ Important for assignments:
 - Retrieve data
 - Display in JSP
 
-### 9. Deployment & Server
+## 9. Deployment & Server
 Servlets need a server:
 - Apache Tomcat (most common)
 - Jetty / GlassFish
