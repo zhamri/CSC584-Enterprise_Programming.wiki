@@ -1,4 +1,4 @@
-## Project Structure
+## Common Project Structure
 
 ```
 MyWebApp/
@@ -30,7 +30,7 @@ MyWebApp/
 └── build/ (or target/)          → compiled output (if using Maven/Gradle)
 ```
 
-### `src/` (Java Code Layer)
+### 1. `src/` (Java Code Layer)
 Organize using packages
 - `servlet/` → all Servlets (controller layer)
 - `model/` → JavaBean / POJO (data)
@@ -41,7 +41,7 @@ This follows MVC pattern:
 - View → JSP
 - Controller → Servlet
 
-### `WebContent/` or `webapp/`
+### 2. `WebContent/` or `webapp/`
 This is what the browser can access.
 
 Common files:
@@ -49,7 +49,7 @@ Common files:
 - `.jsp` files → UI (View)
 - `css/`, `js/` → frontend assets
 
-### `WEB-INF/`
+### 3. `WEB-INF/`
 This folder is NOT accessible directly via browser.
 
 Contains:
@@ -65,7 +65,7 @@ Example:
 http://localhost:8080/MyWebApp/WEB-INF/web.xml ❌ NOT ALLOWED
 ```
 
-### `web.xml` Servlet Mapping
+### 4. `web.xml` Servlet Mapping
 Example:
 ```xml
 <web-app>
@@ -124,6 +124,15 @@ MyWebApp/
 │   └── WEB-INF/
 │       └── web.xml
 ```
+
+## `webapp/` vs `WebContent/`
+
+| Feature      | webapp           | WebContent                    |
+| ------------ | ---------------- | ----------------------------- |
+| Used by      | Maven / Gradle   | Eclipse (Dynamic Web Project) |
+| Standard     | ✅ Yes (industry) | ❌ No (IDE-specific)           |
+| Modern?      | ✅ Yes            | ❌ Older                       |
+| Recommended? | ✅ YES            | OK for beginners              |
 
 ## Best Practices
 1. Always separate:
