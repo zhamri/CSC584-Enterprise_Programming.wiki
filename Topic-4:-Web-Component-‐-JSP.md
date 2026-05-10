@@ -52,7 +52,7 @@ Program: ${program}
 request.setAttribute("name", name);
 ```
 Forward to JSP:
-```
+```java
 RequestDispatcher rd = request.getRequestDispatcher("result.jsp");
 rd.forward(request, response);
 ```
