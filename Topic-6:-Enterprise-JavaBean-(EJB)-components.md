@@ -1,17 +1,17 @@
-### Goal
+## Goal
 To introduce students to Enterprise JavaBeans (EJB) as server-side components used to manage business logic in enterprise applications.
 
-### 🎯 Learning Objectives
+## 🎯 Learning Objectives
 
 Students should be able to:
-1. Explain the concept of JavaBeans and EJB
-1. Differentiate between JavaBean and Enterprise JavaBean
+1. Explain the concept of JavaBeans and Enterprise JavaBean (EJB)
+1. Differentiate between JavaBean and EJB
 1. Describe the types of EJB (Session, Entity, Message-Driven)
 1. Understand the role of EJB in enterprise architecture
 1. Apply simple JavaBean concepts in web applications
 
 
-### 📌 Topics to Cover
+## 📌 Topics to Cover
 1. Introduction to JavaBean
    - What is a JavaBean
    - Properties (getter & setter)
@@ -31,11 +31,11 @@ Students should be able to:
    - Integration with Servlet and JSP
 
 
-### 🛠️ Hands-on Activity
+## 🛠️ Hands-on Activity (Tutorial)
 Activity: Using JavaBeans in Student Management System
 
 Students are required to:
-1. Create JavaBean Class
+#### 1. Create JavaBean Class
 
 Example: Student.java
 
@@ -43,10 +43,11 @@ Attributes:
    - name
    - email
    - program
+
 Include:
    - Getter and Setter methods
 
-2. Use JavaBeans in Servlet
+#### 2. Use JavaBeans in Servlet
    - Create object:
 ```
 Student s = new Student();
@@ -60,7 +61,7 @@ s.setName(name);
 request.setAttribute("student", s);
 ```
 
-3. Display in JSP
+#### 3. Display in JSP
    - Access using Expression Language:
 ```
 ${student.name}
@@ -68,7 +69,7 @@ ${student.email}
 ${student.program}
 ```
 
-4. (Conceptual EJB Understanding)
+#### 4. (Conceptual EJB Understanding)
    - Students explain:
      - Where a Session Bean would be used
      - Where MDB might be used (e.g., email notification system)
@@ -80,7 +81,7 @@ Students should produce:
 1. JSP page displaying object data
 1. Simple explanation of EJB types
 
-### 📚 Suggested Readings
+## 📚 Suggested Readings
 1. Oracle JavaBeans Tutorial
 https://docs.oracle.com/javase/tutorial/javabeans/
 1. Introduction to EJB
